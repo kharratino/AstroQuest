@@ -1,0 +1,121 @@
+.shell {
+  width: min(92%,76rem);
+  margin-inline: auto;
+}
+.header__inner {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding-block: 1rem;
+}
+.header nav {
+  display: flex;
+  gap: .85rem;
+  flex-wrap: wrap;
+  width: 100%;
+  order: 3;
+}
+.hero {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+  padding-block: clamp(2rem,7vw,6rem);
+}
+.hero picture {
+  border: 1px solid var(--line);
+  border-radius: 2rem;
+  overflow: hidden;
+}
+.intro {
+  padding-block: 3rem 1.5rem;
+}
+.cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: .75rem;
+  margin-bottom: 3rem;
+  text-align: center;
+}
+.stats strong {
+  display: block;
+  font-size: clamp(1.5rem,4vw,2.5rem);
+  color: var(--accent);
+}
+.filters,.form__row {
+  display: grid;
+  gap: 1rem;
+}
+.detail {
+  display: grid;
+  gap: 1.5rem;
+  margin-block: 1.5rem;
+  padding: 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: var(--surface);
+  scroll-margin-top: 1rem;
+}
+.facts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+.facts dd {
+  margin: 0;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+.facts dt {
+  font-size: .85rem;
+  color: var(--muted);
+}
+.footer {
+  margin-top: 4rem;
+  border-top: 1px solid var(--line);
+  padding-block: 2rem;
+}
+.footer .shell {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.form {
+  display: grid;
+  gap: 1rem;
+}
+.panel {
+  max-width: 48rem;
+  margin-inline: auto;
+}
+.answers {
+  display: grid;
+  gap: .75rem;
+}
+@media(min-width:42rem) {
+  .cards {
+    grid-template-columns: repeat(2,1fr);
+  }
+  .filters,.form__row,.detail,.hero {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media(min-width:68rem) {
+  .cards {
+    grid-template-columns: repeat(4,1fr);
+  }
+  .header nav {
+    width: auto;
+    order: 0;
+    margin-left: auto;
+  }
+  .hero {
+    grid-template-columns: 1.15fr 1fr;
+  }
+}

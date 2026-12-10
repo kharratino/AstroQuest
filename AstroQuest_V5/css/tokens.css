@@ -1,0 +1,27 @@
+:root {
+  --night: #080d1c;
+  --navy: #142440;
+  --ice: #f8fafc;
+  --sky: #7dd3fc;
+  --space: 1rem;
+  --bg: var(--night);
+  --surface: var(--navy);
+  --text: var(--ice);
+  --accent: var(--sky);
+  --muted: #c1cde1;
+  --line: #65758f;
+  --action: #a5b4fc;
+  --action-text: #101530;
+  color-scheme: dark;
+}
+:root[data-theme=light] {
+  --bg: var(--ice);
+  --surface: #e7edf8;
+  --text: #142440;
+  --accent: #075985;
+  --muted: #36465e;
+  --line: #687b98;
+  --action: #3730a3;
+  --action-text: #fff;
+  color-scheme: light;
+}

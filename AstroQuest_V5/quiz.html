@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="fr">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <meta content="AstroQuest, explorer le système solaire." name="description"/>
+  <title>
+   Quiz | AstroQuest
+  </title>
+  <link href="css/main.css" rel="stylesheet"/>
+  <script defer="True" src="js/loader.js">
+  </script>
+ </head>
+ <body>
+  <a class="skip" href="#main">
+   Aller au contenu
+  </a>
+  <header class="header">
+   <div class="shell header__inner">
+    <a class="brand" href="index.html">
+     <svg aria-hidden="true" height="28" viewbox="0 0 32 32" width="28">
+      <circle cx="16" cy="16" fill="none" r="9" stroke="currentColor" stroke-width="2">
+      </circle>
+      <ellipse cx="16" cy="16" fill="none" rx="15" ry="5" stroke="currentColor" stroke-width="2" transform="rotate(-35 16 16)">
+      </ellipse>
+     </svg>
+     ASTRO
+     <span>
+      QUEST
+     </span>
+    </a>
+    <button aria-controls="nav" aria-expanded="false" class="button button--small" hidden="" id="menu">
+     Menu
+    </button>
+    <nav aria-label="Navigation principale" id="nav">
+     <a href="index.html">
+      Accueil
+     </a>
+     <a href="planetes.html">
+      Planètes
+     </a>
+     <a href="constellations.html">
+      Constellations
+     </a>
+     <a href="calculateur.html">
+      Calculateur
+     </a>
+     <a href="galaxies.html">
+      Galaxies
+     </a>
+     <a href="phenomenes.html">
+      Phénomènes
+     </a>
+     <a aria-current="page" href="quiz.html">
+      Quiz
+     </a>
+    </nav>
+    <button aria-pressed="false" class="button button--small" hidden="" id="theme">
+     Mode clair
+    </button>
+   </div>
+  </header>
+  <main class="shell" id="main" tabindex="-1">
+   <section class="intro">
+    <p class="eyebrow">
+     MISSION 04 / ENTRAÎNEMENT
+    </p>
+    <h1>
+     Teste tes connaissances
+    </h1>
+    <p>
+     40 questions pour devenir explorateur.
+    </p>
+   </section>
+   <noscript>
+    <p>
+     JavaScript est nécessaire pour le quiz interactif. Le corrigé ci-dessous reste consultable.
+    </p>
+   </noscript>
+   <section class="panel" hidden="" id="quiz">
+    <p id="progress-text">
+    </p>
+    <progress aria-label="Progression" id="progress" max="40" value="0">
+    </progress>
+    <h2 id="question" tabindex="-1">
+    </h2>
+    <div class="answers" id="answers">
+    </div>
+    <p id="feedback" role="status">
+    </p>
+    <button class="button button--primary" disabled="" id="next">
+     Suivant
+    </button>
+    <p id="best">
+    </p>
+   </section>
+   <details class="panel" id="correction">
+    <summary>
+     Consulter les questions et le corrigé (mode lecture)
+    </summary>
+    <p>
+     Quelle est la plus grande planète du système solaire ?
+     <strong>
+      Jupiter
+     </strong>
+    </p>
+    <p>
+     Quelle est la planète rouge ?
+     <strong>
+      Mars
+     </strong>
+    </p>
+    <p>
+     Combien de planètes compte le système solaire ?
+     <strong>
+      8
+     </strong>
+    </p>
+    <p>
+     Quelle planète est la plus proche du Soleil ?
+     <strong>
+      Mercure
+     </strong>
+    </p>
+    <p>
+     Quelle planète est célèbre pour ses anneaux ?
+     <strong>
+      Saturne
+     </strong>
+    </p>
+    <p>
+     Quelle planète est la plus éloignée du Soleil ?
+     <strong>
+      Neptune
+     </strong>
+    </p>
+    <p>
+     Quelle planète possède un axe très incliné ?
+     <strong>
+      Uranus
+     </strong>
+    </p>
+    <p>
+     Quelle est la catégorie de Pluton ?
+     <strong>
+      Planète naine
+     </strong>
+    </p>
+    <p>
+     Où se trouve Cérès ?
+     <strong>
+      Ceinture d’astéroïdes
+     </strong>
+    </p>
+    <p>
+     Qu’est-ce qu’une exoplanète ?
+     <strong>
+      Une planète hors du système solaire
+     </strong>
+    </p>
+    <p>
+     Autour de quelle étoile tourne Proxima Centauri b ?
+     <strong>
+      Proxima du Centaure
+     </strong>
+    </p>
+    <p>
+     Quelle planète naine a une forme allongée ?
+     <strong>
+      Hauméa
+     </strong>
+    </p>
+    <p>
+     Quelle est la troisième planète depuis le Soleil ?
+     <strong>
+      Terre
+     </strong>
+    </p>
+    <p>
+     Quelle planète est une géante de glace ?
+     <strong>
+      Neptune
+     </strong>
+    </p>
+    <p>
+     Quelle planète possède la Grande Tache rouge ?
+     <strong>
+      Jupiter
+     </strong>
+    </p>
+    <p>
+     Quelle planète naine met environ 305 ans à orbiter ?
+     <strong>
+      Makémaké
+     </strong>
+    </p>
+    <p>
+     Quelle exoplanète est une géante gazeuse ?
+     <strong>
+      51 Pegasi b
+     </strong>
+    </p>
+    <p>
+     Quelle planète a une atmosphère responsable d’un fort effet de serre ?
+     <strong>
+      Vénus
+     </strong>
+    </p>
+    <p>
+     Quelle planète fait le tour du Soleil en environ 88 jours ?
+     <strong>
+      Mercure
+     </strong>
+    </p>
+    <p>
+     Combien de planètes naines sont reconnues par l’UAI selon la NASA ?
+     <strong>
+      5
+     </strong>
+    </p>
+    <p>
+     Quelle galaxie contient le Soleil ?
+     <strong>
+      Voie lactée
+     </strong>
+    </p>
+    <p>
+     Quel est le nom de M31 ?
+     <strong>
+      Andromède
+     </strong>
+    </p>
+    <p>
+     Quel est le nom de M51 ?
+     <strong>
+      Tourbillon
+     </strong>
+    </p>
+    <p>
+     Quelle galaxie appartient au Groupe local ?
+     <strong>
+      M33
+     </strong>
+    </p>
+    <p>
+     Quel objet masque le Soleil lors d’une éclipse solaire ?
+     <strong>
+      La Lune
+     </strong>
+    </p>
+    <p>
+     Quelle ombre traverse la Lune lors d’une éclipse lunaire ?
+     <strong>
+      Celle de la Terre
+     </strong>
+    </p>
+    <p>
+     Comment nomme-t-on une explosion stellaire très lumineuse ?
+     <strong>
+      Supernova
+     </strong>
+    </p>
+    <p>
+     La lumière peut-elle sortir de l’intérieur de l’horizon d’un trou noir ?
+     <strong>
+      Non
+     </strong>
+    </p>
+    <p>
+     Quel phénomène produit des traînées lumineuses dans l’atmosphère ?
+     <strong>
+      Météores
+     </strong>
+    </p>
+    <p>
+     Quelle exoplanète tourne autour de deux étoiles ?
+     <strong>
+      Kepler-16 b
+     </strong>
+    </p>
+    <p>
+     Une zone habitable prouve-t-elle la présence de vie ?
+     <strong>
+      Non
+     </strong>
+    </p>
+    <p>
+     Combien de planètes comporte le système TRAPPIST-1 ?
+     <strong>
+      7
+     </strong>
+    </p>
+    <p>
+     Quel objet est une galaxie ?
+     <strong>
+      M104
+     </strong>
+    </p>
+    <p>
+     Quelle force favorise l’effondrement d’un nuage de gaz ?
+     <strong>
+      Gravité
+     </strong>
+    </p>
+    <p>
+     Quel monde est une exoplanète ?
+     <strong>
+      Kepler-22 b
+     </strong>
+    </p>
+    <p>
+     Quel objet est une planète naine ?
+     <strong>
+      Éris
+     </strong>
+    </p>
+    <p>
+     Le Soleil est-il une étoile ?
+     <strong>
+      Oui
+     </strong>
+    </p>
+    <p>
+     Que contient une galaxie ?
+     <strong>
+      Des étoiles
+     </strong>
+    </p>
+    <p>
+     Quelle planète appartient au système solaire ?
+     <strong>
+      Saturne
+     </strong>
+    </p>
+    <p>
+     Quel monde a une période orbitale proche de 8,7 jours ?
+     <strong>
+      Kepler-1649 b
+     </strong>
+    </p>
+   </details>
+  </main>
+  <footer class="footer">
+   <div class="shell">
+    ASTROQUEST · Projet pédagogique
+    <span>
+     Illustrations artistiques originales ·
+     <a href="calculateur.html">
+      Calculateur
+     </a>
+    </span>
+   </div>
+  </footer>
+ </body>
+</html>

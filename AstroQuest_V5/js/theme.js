@@ -1,0 +1,2 @@
+import { read, write } from './storage.js';
+export function initTheme() { const button = document.querySelector('#theme'); let theme = read('astro-theme', 'dark'); function apply() { document.documentElement.dataset.theme = theme; button.textContent = theme === 'dark' ? 'Mode clair' : 'Mode sombre'; button.setAttribute('aria-pressed', String(theme === 'light')); } apply(); button.hidden = false; button.addEventListener('click', () => { theme = theme === 'dark' ? 'light' : 'dark'; write('astro-theme', theme); apply(); }); }

@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="fr">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <meta content="AstroQuest, explorer le système solaire." name="description"/>
+  <title>
+   Planètes | AstroQuest
+  </title>
+  <link href="css/main.css" rel="stylesheet"/>
+  <script defer="True" src="js/loader.js">
+  </script>
+ </head>
+ <body>
+  <a class="skip" href="#main">
+   Aller au contenu
+  </a>
+  <header class="header">
+   <div class="shell header__inner">
+    <a class="brand" href="index.html">
+     <svg aria-hidden="true" height="28" viewbox="0 0 32 32" width="28">
+      <circle cx="16" cy="16" fill="none" r="9" stroke="currentColor" stroke-width="2">
+      </circle>
+      <ellipse cx="16" cy="16" fill="none" rx="15" ry="5" stroke="currentColor" stroke-width="2" transform="rotate(-35 16 16)">
+      </ellipse>
+     </svg>
+     ASTRO
+     <span>
+      QUEST
+     </span>
+    </a>
+    <button aria-controls="nav" aria-expanded="false" class="button button--small" hidden="" id="menu">
+     Menu
+    </button>
+    <nav aria-label="Navigation principale" id="nav">
+     <a href="index.html">
+      Accueil
+     </a>
+     <a aria-current="page" href="planetes.html">
+      Planètes
+     </a>
+     <a href="constellations.html">
+      Constellations
+     </a>
+     <a href="calculateur.html">
+      Calculateur
+     </a>
+     <a href="galaxies.html">
+      Galaxies
+     </a>
+     <a href="phenomenes.html">
+      Phénomènes
+     </a>
+     <a href="quiz.html">
+      Quiz
+     </a>
+    </nav>
+    <button aria-pressed="false" class="button button--small" hidden="" id="theme">
+     Mode clair
+    </button>
+   </div>
+  </header>
+  <main class="shell" id="main" tabindex="-1">
+   <section class="intro">
+    <p class="eyebrow">
+     MISSION 02 / ATLAS
+    </p>
+    <h1>
+     Atlas des mondes
+    </h1>
+    <p>
+     30 mondes à découvrir : 8 planètes du système solaire, 5 planètes naines et 3 exoplanètes.
+    </p>
+   </section>
+   <div class="filters" hidden="" id="filters">
+    <label>
+     Rechercher
+     <input id="search" placeholder="Ex. Mars" type="search"/>
+    </label>
+    <label>
+     Catégorie
+     <select id="category">
+      <option value="">
+       Toutes
+      </option>
+      <option value="tellurique">
+       Tellurique
+      </option>
+      <option value="gazeuse">
+       Géante gazeuse
+      </option>
+      <option value="glace">
+       Géante de glace
+      </option>
+      <option value="naine">
+       Planète naine
+      </option>
+      <option value="exo">
+       Exoplanète
+      </option>
+     </select>
+    </label>
+   </div>
+   <p id="results" role="status">
+   </p>
+   <div class="cards" id="planet-list">
+    <article class="planet-card" data-category="tellurique" data-name="Mercure">
+     <picture>
+      <source sizes="(max-width: 650px) 90vw, 40vw" srcset="assets/images/mercure-360.webp 360w, assets/images/mercure-720.webp 720w" type="image/webp"/>
+      <img alt="Illustration artistique de Mercure" height="489" loading="lazy" src="assets/images/mercure-720.webp" width="720"/>
+     </picture>
+     <div class="planet-card__body">
+      <span class="badge">
+       tellurique
+      </span>
+      <h2 class="planet-card__title">
+       Mercure
+      </h2>
+      <p>
+       La planète la plus proche du Soleil.
+      </p>
+      <a class="text-link" href="planete.html#mercure">
+       Découvrir Mercure →
+      </a>
+     </div>
+    </article>
+    <article class="planet-card" data-category="tellurique" data-name="Vénus">
+     <picture>
+      <source sizes="(max-width: 650px) 90vw, 40vw" srcset="assets/images/venus-360.webp 360w, assets/images/venus-720.webp 720w" type="image/webp"/>
+      <img alt="Illustration artistique de Vénus" height="489" loading="lazy" src="assets/images/venus-720.webp" width="720"/>
+     </picture>
+     <div class="planet-card__body">
+      <span class="badge">
+       tellurique
+      </span>
+      <h2 class="planet-card__title">
+       Vénus
+      </h2>
+      <p>
+       Un monde enveloppé de nuages épais.
+      </p>
+      <a class="text-link" href="planete.html#venus">
+       Découvrir Vénus →
+      </a>
+     </div>
+    </article>
+    <article class="planet-card" data-category="tellurique" data-name="Terre">
+     <picture>
+      <source sizes="(max-width: 650px) 90vw, 40vw" srcset="assets/images/terre-360.webp 360w, assets/images/terre-720.webp 720w" type="image/webp"/>
+      <img alt="Illustration artistique de Terre" height="489" loading="lazy" src="assets/images/terre-720.webp" width="720"/>
+     </picture>
+     <div class="planet-card__body">
+      <span class="badge">
+       tellurique
+      </span>
+      <h2 class="planet-card__title">
+       Terre
+      </h2>
+      <p>
+       Notre planète et son océan mondial.
+      </p>
+      <a class="text-link" href="planete.html#terre">
+       Découvrir Terre →
+      </a>
+     </div>
+    </article>
+    <article class="planet-card" data-category="tellurique" data-name="Mars">
+     <picture>
+      <source sizes="(max-width: 650px) 90vw, 40vw" srcset="assets/images/mars-360.webp 360w, assets/images/mars-720.webp 720w" type="image/webp"/>
+      <img alt="Illustration artistique de Mars" height="489" loading="lazy" src="assets/images/mars-720.webp" width="720"/>
+     </picture>
+     <div class="planet-card__body">
+      <span class="badge">
+       tellurique
+      </span>
+      <h2 class="planet-card__title">
+       Mars
+      </h2>
+      <p>
+       La célèbre planète rouge.
+      </p>
+      <a class="text-link" href="planete.html#mars">
+       Découvrir Mars →
+      </a>
+     </div>
+    </article>
+    <article class="planet-card" data-category="gazeuse" data-name="Jupiter">
+     <picture>
+      <source sizes="(max-width: 650px) 90vw, 40vw" srcset="assets/images/jupiter-360.webp 360w, assets/images/jupiter-720.webp 720w" type="image/webp"/>
+      <img alt="Illustration artistique de Jupiter" height="489" loading="lazy" src="assets/images/jupiter-720.webp" width="720"/>
+     </picture>
+     <div class="planet-card__body">
+      <span class="badge">
+       gazeuse
+      </span>
+      <h2 class="planet-card__title">
+       Jupiter
+      </h2>
+      <p>
+       La plus grande planète du système solaire.
+      </p>
+      <a class="text-link" href="planete.html#jupiter">
+       Découvrir Jupiter →
+      </a>
+     </div>
+    </article>
+    <article class="planet-card" data-category="gazeuse" data-name="Saturne">
+     <picture>
+      <source sizes="(max-width: 650px) 90vw, 40vw" srcset="assets/images/saturne-360.webp 360w, assets/images/saturne-720.webp 720w" type="image/webp"/>
+      <img alt="Illustration artistique de Saturne" height="489" loading="lazy" src="assets/images/saturne-720.webp" width="720"/>
+     </picture>
+     <div class="planet-card__body">
+      <span class="badge">
+       gazeuse
+      </span>
+      <h2 class="planet-card__title">
+       Saturne
+      </h2>
+      <p>
+       Une géante connue pour ses anneaux.
+      </p>
+      <a class="text-link" href="planete.html#saturne">
+       Découvrir Saturne →
+      </a>
+     </div>
+    </article>
+    <article class="planet-card" data-category="glace" data-name="Uranus">
+     <picture>
+      <source sizes="(max-width: 650px) 90vw, 40vw" srcset="assets/images/uranus-360.webp 360w, assets/images/uranus-720.webp 720w" type="image/webp"/>
+      <img alt="Illustration artistique de Uranus" height="489" loading="lazy" src="assets/images/uranus-720.webp" width="720"/>
+     </picture>
+     <div class="planet-card__body">
+      <span class="badge">
+       glace
+      </span>
+      <h2 class="planet-card__title">
+       Uranus
+      </h2>
+      <p>
+       Une géante de glace inclinée.
+      </p>
+      <a class="text-link" href="planete.html#uranus">
+       Découvrir Uranus →
+      </a>
+     </div>
+    </article>
+    <article class="planet-card" data-category="glace" data-name="Neptune">
+     <picture>
+      <source sizes="(max-width: 650px) 90vw, 40vw" srcset="assets/images/neptune-360.webp 360w, assets/images/neptune-720.webp 720w" type="image/webp"/>
+      <img alt="Illustration artistique de Neptune" height="489" loading="lazy" src="assets/images/neptune-720.webp" width="720"/>
+     </picture>
+     <div class="planet-card__body">
+      <span class="badge">
+       glace
+      </span>
+      <h2 class="planet-card__title">
+       Neptune
+      </h2>
+      <p>
+       Une géante de glace lointaine.
+      </p>
+      <a class="text-link" href="planete.html#neptune">
+       Découvrir Neptune →
+      </a>
+     </div>
+    </article>
+    <article class="planet-card" data-category="naine" data-name="Cérès">
+     <picture>
+      <source sizes="(max-width: 650px) 90vw, 40vw" srcset="assets/images/ceres-360.webp 360w, assets/images/ceres-720.webp 720w" type="image/webp"/>
+      <img alt="Illustration artistique de Cérès" height="489" loading="lazy" src="assets/images/ceres-720.webp" width="720"/>
+     </picture>
+     <div class="planet-card__body">
+      <span class="badge">
+       Planète naine
+      </span>
+      <h2 class="planet-card__title">
+       Cérès
+      </h2>
+      <p>
+       Située dans la ceinture d’astéroïdes entre Mars et Jupiter.
+      </p>
+      <a class="text-link" href="planete.html#ceres">
+       Découvrir Cérès →
+      </a>
+     </div>
+    </article>
+    <article class="planet-card" data-category="naine" data-name="Pluton">
+     <picture>
+      <source sizes="(max-width: 650px) 90vw, 40vw" srcset="assets/images/pluton-360.webp 360w, assets/images/pluton-720.webp 720w" type="image/webp"/>
+      <img alt="Illustration artistique de Pluton" height="489" loading="lazy" src="assets/images/pluton-720.webp" width="720"/>
+     </picture>
+     <div class="planet-card__body">
+      <span class="badge">
+       Planète naine
+      </span>
+      <h2 class="planet-card__title">
+       Pluton
+      </h2>
+      <p>
+       Monde glacé de la ceinture de Kuiper, classé planète naine en 2006.
+      </p>
+      <a class="text-link" href="planete.html#pluton">
+       Découvrir Pluton →
+      </a>
+     </div>
+    </article>
+    <article class="planet-card" data-category="naine" data-name="Hauméa">
+     <picture>
+      <source sizes="(max-width: 650px) 90vw, 40vw" srcset="assets/images/haumea-360.webp 360w, assets/images/haumea-720.webp 720w" type="image/webp"/>
+      <img alt="Illustration artistique de Hauméa" height="489" loading="lazy" src="assets/images/haumea-720.webp" width="720"/>
+     </picture>
+     <div class="planet-card__body">
+      <span class="badge">
+       Planète naine
+      </span>
+      <h2 class="planet-card__title">
+       Hauméa
+      </h2>
+      <p>
+       Objet glacé à la forme allongée, au-delà de Neptune.
+      </p>
+      <a class="text-link" href="planete.html#haumea">
+       Découvrir Hauméa →
+      </a>
+     </div>
+    </article>
+    <article class="planet-card" data-category="naine" data-name="Makémaké">
+     <picture>
+      <source sizes="(max-width: 650px) 90vw, 40vw" srcset="assets/images/makemake-360.webp 360w, assets/images/makemake-720.webp 720w" type="image/webp"/>
+      <img alt="Illustration artistique de Makémaké" height="489" loading="lazy" src="assets/images/makemake-720.webp" width="720"/>
+     </picture>
+     <div class="planet-card__body">
+      <span class="badge">
+       Planète naine
+      </span>
+      <h2 class="planet-card__title">
+       Makémaké
+      </h2>
+      <p>
+       Objet glacé de la ceinture de Kuiper.
+      </p>
+      <a class="text-link" href="planete.html#makemake">
+       Découvrir Makémaké →
+      </a>
+     </div>
+    </article>
+    <article class="planet-card" data-category="naine" data-name="Éris">
+     <picture>
+      <source sizes="(max-width: 650px) 90vw, 40vw" srcset="assets/images/eris-360.webp 360w, assets/images/eris-720.webp 720w" type="image/webp"/>
+      <img alt="Illustration artistique de Éris" height="489" loading="lazy" src="assets/images/eris-720.webp" width="720"/>
+     </picture>
+     <div class="planet-card__body">
+      <span class="badge">
+       Planète naine
+      </span>
+      <h2 class="planet-card__title">
+       Éris
+      </h2>
+      <p>
+       Monde lointain du système solaire externe.
+      </p>
+      <a class="text-link" href="planete.html#eris">
+       Découvrir Éris →
+      </a>
+     </div>
+    </article>
+    <article class="planet-card" data-category="exo" data-name="Proxima Centauri b">
+     <picture>
+      <source sizes="(max-width: 650px) 90vw, 40vw" srcset="assets/images/proxima-360.webp 360w, assets/images/proxima-720.webp 720w" type="image/webp"/>
+      <img alt="Illustration artistique de Proxima Centauri b" height="489" loading="lazy" src="assets/images/proxima-720.webp" width="720"/>
+     </picture>
+     <div class="planet-card__body">
+      <span class="badge">
+       Exoplanète
+      </span>
+      <h2 class="planet-card__title">
+       Proxima Centauri b
+      </h2>
+      <p>
+       Super-Terre orbitant autour de Proxima du Centaure.
+      </p>
+      <a class="text-link" href="planete.html#proxima">
+       Découvrir Proxima Centauri b →
+      </a>
+     </div>
+    </article>
+    <article class="planet-card" data-category="exo" data-name="TRAPPIST-1 e">
+     <picture>
+      <source sizes="(max-width: 650px) 90vw, 40vw" srcset="assets/images/trappist-360.webp 360w, assets/images/trappist-720.webp 720w" type="image/webp"/>
+      <img alt="Illustration artistique de TRAPPIST-1 e" height="489" loading="lazy" src="assets/images/trappist-720.webp" width="720"/>
+     </picture>
+     <div class="planet-card__body">
+      <span class="badge">
+       Exoplanète
+      </span>
+      <h2 class="planet-card__title">
+       TRAPPIST-1 e
+      </h2>
+      <p>
+       Planète de type terrestre autour d’une étoile de type M.
+      </p>
+      <a class="text-link" href="planete.html#trappist">
+       Découvrir TRAPPIST-1 e →
+      </a>
+     </div>
+    </article>
+    <article class="planet-card" data-category="exo" data-name="51 Pegasi b">
+     <picture>
+      <source sizes="(max-width: 650px) 90vw, 40vw" srcset="assets/images/pegasi-360.webp 360w, assets/images/pegasi-720.webp 720w" type="image/webp"/>
+      <img alt="Illustration artistique de 51 Pegasi b" height="489" loading="lazy" src="assets/images/pegasi-720.webp" width="720"/>
+     </picture>
+     <div class="planet-card__body">
+      <span class="badge">
+       Exoplanète
+      </span>
+      <h2 class="planet-card__title">
+       51 Pegasi b
+      </h2>
+      <p>
+       Géante gazeuse orbitant autour d’une étoile de type G.
+      </p>
+      <a class="text-link" href="planete.html#pegasi">
+       Découvrir 51 Pegasi b →
+      </a>
+     </div>
+    </article>
+    <article class="planet-card" data-category="exo" data-name="Kepler-22 b">
+     <picture>
+      <source sizes="(max-width: 650px) 90vw, 40vw" srcset="assets/images/kepler22-360.webp 360w, assets/images/kepler22-720.webp 720w" type="image/webp"/>
+      <img alt="Illustration artistique : Kepler-22 b" height="489" loading="lazy" src="assets/images/kepler22-720.webp" width="720"/>
+     </picture>
+     <div class="planet-card__body">
+      <span class="badge">
+       Exoplanète
+      </span>
+      <h2 class="planet-card__title">
+       Kepler-22 b
+      </h2>
+      <p>
+       Un monde situé dans la zone habitable de son étoile ; la présence d’un océan reste hypothétique.
+      </p>
+      <a class="text-link" href="planete.html#kepler22">
+       Découvrir Kepler-22 b →
+      </a>
+     </div>
+    </article>
+    <article class="planet-card" data-category="exo" data-name="Kepler-186 f">
+     <picture>
+      <source sizes="(max-width: 650px) 90vw, 40vw" srcset="assets/images/kepler186-360.webp 360w, assets/images/kepler186-720.webp 720w" type="image/webp"/>
+      <img alt="Illustration artistique : Kepler-186 f" height="489" loading="lazy" src="assets/images/kepler186-720.webp" width="720"/>
+     </picture>
+     <div class="planet-card__body">
+      <span class="badge">
+       Exoplanète
+      </span>
+      <h2 class="planet-card__title">
+       Kepler-186 f
+      </h2>
+      <p>
+       Une planète de taille proche de la Terre dans la zone habitable de son étoile.
+      </p>
+      <a class="text-link" href="planete.html#kepler186">
+       Découvrir Kepler-186 f →
+      </a>
+     </div>
+    </article>
+    <article class="planet-card" data-category="exo" data-name="Kepler-452 b">
+     <picture>
+      <source sizes="(max-width: 650px) 90vw, 40vw" srcset="assets/images/kepler452-360.webp 360w, assets/images/kepler452-720.webp 720w" type="image/webp"/>
+      <img alt="Illustration artistique : Kepler-452 b" height="489" loading="lazy" src="assets/images/kepler452-720.webp" width="720"/>
+     </picture>
+     <div class="planet-card__body">
+      <span class="badge">
+       Exoplanète
+      </span>
+      <h2 class="planet-card__title">
+       Kepler-452 b
+      </h2>
+      <p>
+       Un monde en orbite autour d’une étoile comparable au Soleil.
+      </p>
+      <a class="text-link" href="planete.html#kepler452">
+       Découvrir Kepler-452 b →
+      </a>
+     </div>
+    </article>
+    <article class="planet-card" data-category="exo" data-name="Kepler-16 b">
+     <picture>
+      <source sizes="(max-width: 650px) 90vw, 40vw" srcset="assets/images/kepler16-360.webp 360w, assets/images/kepler16-720.webp 720w" type="image/webp"/>
+      <img alt="Illustration artistique : Kepler-16 b" height="489" loading="lazy" src="assets/images/kepler16-720.webp" width="720"/>
+     </picture>
+     <div class="planet-card__body">
+      <span class="badge">
+       Exoplanète
+      </span>
+      <h2 class="planet-card__title">
+       Kepler-16 b
+      </h2>
+      <p>
+       Cette planète tourne autour de deux étoiles.
+      </p>
+      <a class="text-link" href="planete.html#kepler16">
+       Découvrir Kepler-16 b →
+      </a>
+     </div>
+    </article>
+    <article class="planet-card" data-category="exo" data-name="Kepler-62 f">
+     <picture>
+      <source sizes="(max-width: 650px) 90vw, 40vw" srcset="assets/images/kepler62-360.webp 360w, assets/images/kepler62-720.webp 720w" type="image/webp"/>
+      <img alt="Illustration artistique : Kepler-62 f" height="489" loading="lazy" src="assets/images/kepler62-720.webp" width="720"/>
+     </picture>
+     <div class="planet-card__body">
+      <span class="badge">
+       Exoplanète
+      </span>
+      <h2 class="planet-card__title">
+       Kepler-62 f
+      </h2>
+      <p>
+       Une planète dans la zone habitable ; cela ne démontre pas la présence de vie.
+      </p>
+      <a class="text-link" href="planete.html#kepler62">
+       Découvrir Kepler-62 f →
+      </a>
+     </div>
+    </article>
+    <article class="planet-card" data-category="exo" data-name="Kepler-7 b">
+     <picture>
+      <source sizes="(max-width: 650px) 90vw, 40vw" srcset="assets/images/kepler7-360.webp 360w, assets/images/kepler7-720.webp 720w" type="image/webp"/>
+      <img alt="Illustration artistique : Kepler-7 b" height="489" loading="lazy" src="assets/images/kepler7-720.webp" width="720"/>
+     </picture>
+     <div class="planet-card__body">
+      <span class="badge">
+       Exoplanète
+      </span>
+      <h2 class="planet-card__title">
+       Kepler-7 b
+      </h2>
+      <p>
+       Une géante chaude dont les astronomes ont étudié la couverture nuageuse.
+      </p>
+      <a class="text-link" href="planete.html#kepler7">
+       Découvrir Kepler-7 b →
+      </a>
+     </div>
+    </article>
+    <article class="planet-card" data-category="exo" data-name="GJ 15 A b">
+     <picture>
+      <source sizes="(max-width: 650px) 90vw, 40vw" srcset="assets/images/gj15-360.webp 360w, assets/images/gj15-720.webp 720w" type="image/webp"/>
+      <img alt="Illustration artistique : GJ 15 A b" height="489" loading="lazy" src="assets/images/gj15-720.webp" width="720"/>
+     </picture>
+     <div class="planet-card__body">
+      <span class="badge">
+       Exoplanète
+      </span>
+      <h2 class="planet-card__title">
+       GJ 15 A b
+      </h2>
+      <p>
+       Une planète autour d’une étoile naine rouge proche du Soleil.
+      </p>
+      <a class="text-link" href="planete.html#gj15">
+       Découvrir GJ 15 A b →
+      </a>
+     </div>
+    </article>
+    <article class="planet-card" data-category="exo" data-name="HAT-P-11 b">
+     <picture>
+      <source sizes="(max-width: 650px) 90vw, 40vw" srcset="assets/images/hat11-360.webp 360w, assets/images/hat11-720.webp 720w" type="image/webp"/>
+      <img alt="Illustration artistique : HAT-P-11 b" height="489" loading="lazy" src="assets/images/hat11-720.webp" width="720"/>
+     </picture>
+     <div class="planet-card__body">
+      <span class="badge">
+       Exoplanète
+      </span>
+      <h2 class="planet-card__title">
+       HAT-P-11 b
+      </h2>
+      <p>
+       Une planète en orbite rapprochée, dont l’atmosphère a été étudiée.
+      </p>
+      <a class="text-link" href="planete.html#hat11">
+       Découvrir HAT-P-11 b →
+      </a>
+     </div>
+    </article>
+    <article class="planet-card" data-category="exo" data-name="Kepler-1649 b">
+     <picture>
+      <source sizes="(max-width: 650px) 90vw, 40vw" srcset="assets/images/kepler1649-360.webp 360w, assets/images/kepler1649-720.webp 720w" type="image/webp"/>
+      <img alt="Illustration artistique : Kepler-1649 b" height="489" loading="lazy" src="assets/images/kepler1649-720.webp" width="720"/>
+     </picture>
+     <div class="planet-card__body">
+      <span class="badge">
+       Exoplanète
+      </span>
+      <h2 class="planet-card__title">
+       Kepler-1649 b
+      </h2>
+      <p>
+       Une super-Terre dont la période orbitale est d’environ 8,7 jours.
+      </p>
+      <a class="text-link" href="planete.html#kepler1649">
+       Découvrir Kepler-1649 b →
+      </a>
+     </div>
+    </article>
+    <article class="planet-card" data-category="exo" data-name="TRAPPIST-1 b">
+     <picture>
+      <source sizes="(max-width: 650px) 90vw, 40vw" srcset="assets/images/trappistb-360.webp 360w, assets/images/trappistb-720.webp 720w" type="image/webp"/>
+      <img alt="Illustration artistique : TRAPPIST-1 b" height="489" loading="lazy" src="assets/images/trappistb-720.webp" width="720"/>
+     </picture>
+     <div class="planet-card__body">
+      <span class="badge">
+       Exoplanète
+      </span>
+      <h2 class="planet-card__title">
+       TRAPPIST-1 b
+      </h2>
+      <p>
+       Le monde le plus proche de son étoile dans ce système de sept planètes.
+      </p>
+      <a class="text-link" href="planete.html#trappistb">
+       Découvrir TRAPPIST-1 b →
+      </a>
+     </div>
+    </article>
+    <article class="planet-card" data-category="exo" data-name="TRAPPIST-1 c">
+     <picture>
+      <source sizes="(max-width: 650px) 90vw, 40vw" srcset="assets/images/trappistc-360.webp 360w, assets/images/trappistc-720.webp 720w" type="image/webp"/>
+      <img alt="Illustration artistique : TRAPPIST-1 c" height="489" loading="lazy" src="assets/images/trappistc-720.webp" width="720"/>
+     </picture>
+     <div class="planet-card__body">
+      <span class="badge">
+       Exoplanète
+      </span>
+      <h2 class="planet-card__title">
+       TRAPPIST-1 c
+      </h2>
+      <p>
+       Le deuxième monde du système en partant de son étoile.
+      </p>
+      <a class="text-link" href="planete.html#trappistc">
+       Découvrir TRAPPIST-1 c →
+      </a>
+     </div>
+    </article>
+    <article class="planet-card" data-category="exo" data-name="TRAPPIST-1 d">
+     <picture>
+      <source sizes="(max-width: 650px) 90vw, 40vw" srcset="assets/images/trappistd-360.webp 360w, assets/images/trappistd-720.webp 720w" type="image/webp"/>
+      <img alt="Illustration artistique : TRAPPIST-1 d" height="489" loading="lazy" src="assets/images/trappistd-720.webp" width="720"/>
+     </picture>
+     <div class="planet-card__body">
+      <span class="badge">
+       Exoplanète
+      </span>
+      <h2 class="planet-card__title">
+       TRAPPIST-1 d
+      </h2>
+      <p>
+       Le troisième monde du système en partant de son étoile.
+      </p>
+      <a class="text-link" href="planete.html#trappistd">
+       Découvrir TRAPPIST-1 d →
+      </a>
+     </div>
+    </article>
+    <article class="planet-card" data-category="exo" data-name="TRAPPIST-1 f">
+     <picture>
+      <source sizes="(max-width: 650px) 90vw, 40vw" srcset="assets/images/trappistf-360.webp 360w, assets/images/trappistf-720.webp 720w" type="image/webp"/>
+      <img alt="Illustration artistique : TRAPPIST-1 f" height="489" loading="lazy" src="assets/images/trappistf-720.webp" width="720"/>
+     </picture>
+     <div class="planet-card__body">
+      <span class="badge">
+       Exoplanète
+      </span>
+      <h2 class="planet-card__title">
+       TRAPPIST-1 f
+      </h2>
+      <p>
+       Un des sept mondes du système TRAPPIST-1.
+      </p>
+      <a class="text-link" href="planete.html#trappistf">
+       Découvrir TRAPPIST-1 f →
+      </a>
+     </div>
+    </article>
+    <article class="planet-card" data-category="exo" data-name="TRAPPIST-1 g">
+     <picture>
+      <source sizes="(max-width: 650px) 90vw, 40vw" srcset="assets/images/trappistg-360.webp 360w, assets/images/trappistg-720.webp 720w" type="image/webp"/>
+      <img alt="Illustration artistique : TRAPPIST-1 g" height="489" loading="lazy" src="assets/images/trappistg-720.webp" width="720"/>
+     </picture>
+     <div class="planet-card__body">
+      <span class="badge">
+       Exoplanète
+      </span>
+      <h2 class="planet-card__title">
+       TRAPPIST-1 g
+      </h2>
+      <p>
+       Le sixième monde du système en partant de son étoile.
+      </p>
+      <a class="text-link" href="planete.html#trappistg">
+       Découvrir TRAPPIST-1 g →
+      </a>
+     </div>
+    </article>
+   </div>
+  </main>
+  <footer class="footer">
+   <div class="shell">
+    ASTROQUEST · Projet pédagogique
+    <span>
+     Illustrations artistiques originales ·
+     <a href="calculateur.html">
+      Calculateur
+     </a>
+    </span>
+   </div>
+  </footer>
+ </body>
+</html>

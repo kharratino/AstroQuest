@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="fr">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <meta content="AstroQuest, explorer le système solaire." name="description"/>
+  <title>
+   Accueil | AstroQuest
+  </title>
+  <link href="css/main.css" rel="stylesheet"/>
+  <script defer="True" src="js/loader.js">
+  </script>
+ </head>
+ <body>
+  <a class="skip" href="#main">
+   Aller au contenu
+  </a>
+  <header class="header">
+   <div class="shell header__inner">
+    <a class="brand" href="index.html">
+     <svg aria-hidden="true" height="28" viewbox="0 0 32 32" width="28">
+      <circle cx="16" cy="16" fill="none" r="9" stroke="currentColor" stroke-width="2">
+      </circle>
+      <ellipse cx="16" cy="16" fill="none" rx="15" ry="5" stroke="currentColor" stroke-width="2" transform="rotate(-35 16 16)">
+      </ellipse>
+     </svg>
+     ASTRO
+     <span>
+      QUEST
+     </span>
+    </a>
+    <button aria-controls="nav" aria-expanded="false" class="button button--small" hidden="" id="menu">
+     Menu
+    </button>
+    <nav aria-label="Navigation principale" id="nav">
+     <a aria-current="page" href="index.html">
+      Accueil
+     </a>
+     <a href="planetes.html">
+      Planètes
+     </a>
+     <a href="constellations.html">
+      Constellations
+     </a>
+     <a href="calculateur.html">
+      Calculateur
+     </a>
+     <a href="galaxies.html">
+      Galaxies
+     </a>
+     <a href="phenomenes.html">
+      Phénomènes
+     </a>
+     <a href="quiz.html">
+      Quiz
+     </a>
+    </nav>
+    <button aria-pressed="false" class="button button--small" hidden="" id="theme">
+     Mode clair
+    </button>
+   </div>
+  </header>
+  <main class="shell" id="main" tabindex="-1">
+   <section class="hero">
+    <div>
+     <p class="eyebrow">
+      MISSION 01 / EXPLORATION
+     </p>
+     <h1>
+      Au-delà de la Terre.
+      <br/>
+      <em>
+       Vers l’inconnu.
+      </em>
+     </h1>
+     <p>
+      Explore les mondes de notre système solaire, découvre les constellations et teste tes connaissances.
+     </p>
+     <a class="button button--primary" href="planetes.html">
+      Explorer l’univers →
+     </a>
+     <a class="button" href="quiz.html">
+      Tester mes connaissances
+     </a>
+    </div>
+    <picture>
+     <source sizes="(max-width: 650px) 90vw, 40vw" srcset="assets/images/terre-360.webp 360w, assets/images/terre-720.webp 720w" type="image/webp"/>
+     <img alt="Illustration artistique de la Terre" height="489" src="assets/images/terre-720.webp" width="720"/>
+    </picture>
+   </section>
+   <div class="stats">
+    <div>
+     <strong>
+      30
+     </strong>
+     mondes
+    </div>
+    <div>
+     <strong>
+      12
+     </strong>
+     galaxies et phénomènes
+    </div>
+    <div>
+     <strong>
+      40
+     </strong>
+     questions
+    </div>
+   </div>
+   <section>
+    <p class="eyebrow">
+     DESTINATIONS
+    </p>
+    <h2>
+     Choisis ton prochain monde
+    </h2>
+    <div class="cards">
+     <article class="planet-card" data-category="tellurique" data-name="Terre">
+      <picture>
+       <source sizes="(max-width: 650px) 90vw, 40vw" srcset="assets/images/terre-360.webp 360w, assets/images/terre-720.webp 720w" type="image/webp"/>
+       <img alt="Illustration artistique de Terre" height="489" loading="lazy" src="assets/images/terre-720.webp" width="720"/>
+      </picture>
+      <div class="planet-card__body">
+       <span class="badge">
+        tellurique
+       </span>
+       <h2 class="planet-card__title">
+        Terre
+       </h2>
+       <p>
+        Notre planète et son océan mondial.
+       </p>
+       <a class="text-link" href="planete.html#terre">
+        Découvrir Terre →
+       </a>
+      </div>
+     </article>
+     <article class="planet-card" data-category="tellurique" data-name="Mars">
+      <picture>
+       <source sizes="(max-width: 650px) 90vw, 40vw" srcset="assets/images/mars-360.webp 360w, assets/images/mars-720.webp 720w" type="image/webp"/>
+       <img alt="Illustration artistique de Mars" height="489" loading="lazy" src="assets/images/mars-720.webp" width="720"/>
+      </picture>
+      <div class="planet-card__body">
+       <span class="badge">
+        tellurique
+       </span>
+       <h2 class="planet-card__title">
+        Mars
+       </h2>
+       <p>
+        La célèbre planète rouge.
+       </p>
+       <a class="text-link" href="planete.html#mars">
+        Découvrir Mars →
+       </a>
+      </div>
+     </article>
+     <article class="planet-card" data-category="gazeuse" data-name="Jupiter">
+      <picture>
+       <source sizes="(max-width: 650px) 90vw, 40vw" srcset="assets/images/jupiter-360.webp 360w, assets/images/jupiter-720.webp 720w" type="image/webp"/>
+       <img alt="Illustration artistique de Jupiter" height="489" loading="lazy" src="assets/images/jupiter-720.webp" width="720"/>
+      </picture>
+      <div class="planet-card__body">
+       <span class="badge">
+        gazeuse
+       </span>
+       <h2 class="planet-card__title">
+        Jupiter
+       </h2>
+       <p>
+        La plus grande planète du système solaire.
+       </p>
+       <a class="text-link" href="planete.html#jupiter">
+        Découvrir Jupiter →
+       </a>
+      </div>
+     </article>
+    </div>
+   </section>
+   <section class="intro">
+    <h2>
+     Au-delà des planètes
+    </h2>
+    <div class="cards">
+     <article class="panel">
+      <h3>
+       Galaxies
+      </h3>
+      <p>
+       Explore six galaxies.
+      </p>
+      <a href="galaxies.html">
+       Découvrir →
+      </a>
+     </article>
+     <article class="panel">
+      <h3>
+       Phénomènes
+      </h3>
+      <p>
+       Comprends six événements et objets cosmiques.
+      </p>
+      <a href="phenomenes.html">
+       Découvrir →
+      </a>
+     </article>
+    </div>
+   </section>
+  </main>
+  <footer class="footer">
+   <div class="shell">
+    ASTROQUEST · Projet pédagogique
+    <span>
+     Illustrations artistiques originales ·
+     <a href="calculateur.html">
+      Calculateur
+     </a>
+    </span>
+   </div>
+  </footer>
+ </body>
+</html>

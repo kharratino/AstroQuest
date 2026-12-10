@@ -1,0 +1,10 @@
+@media(max-width:67.99rem) {
+  .header #theme {
+    margin-left: auto;
+  }
+}
+@media(min-width:68rem) {
+  #menu {
+    display: none!important;
+  }
+}

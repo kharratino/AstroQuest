@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <meta content="AstroQuest, explorer le système solaire." name="description"/>
+  <title>
+   Calculateur spatial | AstroQuest
+  </title>
+  <link href="css/main.css" rel="stylesheet"/>
+  <script defer="True" src="js/loader.js">
+  </script>
+ </head>
+ <body>
+  <a class="skip" href="#main">
+   Aller au contenu
+  </a>
+  <header class="header">
+   <div class="shell header__inner">
+    <a class="brand" href="index.html">
+     <svg aria-hidden="true" height="28" viewbox="0 0 32 32" width="28">
+      <circle cx="16" cy="16" fill="none" r="9" stroke="currentColor" stroke-width="2">
+      </circle>
+      <ellipse cx="16" cy="16" fill="none" rx="15" ry="5" stroke="currentColor" stroke-width="2" transform="rotate(-35 16 16)">
+      </ellipse>
+     </svg>
+     ASTRO
+     <span>
+      QUEST
+     </span>
+    </a>
+    <button aria-controls="nav" aria-expanded="false" class="button button--small" hidden="" id="menu">
+     Menu
+    </button>
+    <nav aria-label="Navigation principale" id="nav">
+     <a href="index.html">
+      Accueil
+     </a>
+     <a href="planetes.html">
+      Planètes
+     </a>
+     <a href="constellations.html">
+      Constellations
+     </a>
+     <a aria-current="page" href="calculateur.html">
+      Calculateur
+     </a>
+     <a href="galaxies.html">
+      Galaxies
+     </a>
+     <a href="phenomenes.html">
+      Phénomènes
+     </a>
+     <a href="quiz.html">
+      Quiz
+     </a>
+    </nav>
+    <button aria-pressed="false" class="button button--small" hidden="" id="theme">
+     Mode clair
+    </button>
+   </div>
+  </header>
+  <main class="shell" id="main" tabindex="-1">
+   <section class="intro">
+    <p class="eyebrow">
+     MISSION 07 / LABORATOIRE
+    </p>
+    <h1>
+     Calculateur spatial
+    </h1>
+    <p>
+     Découvre ton poids et ton âge sur les autres planètes.
+    </p>
+   </section>
+   <section class="panel">
+    <h2>
+     Voyage dans le système solaire
+    </h2>
+    <p>
+     Ta masse ne change pas : c’est la gravité qui change ton poids.
+    </p>
+    <form class="form" id="calculator">
+     <div class="form__row">
+      <label for="mass">
+       Ta masse sur Terre (kg)
+       <input id="mass" max="1000" min="0.1" name="mass" placeholder="70" required="" step="any" type="number"/>
+      </label>
+      <label for="age">
+       Ton âge terrestre (années)
+       <input id="age" max="150" min="0" name="age" placeholder="20" required="" step="any" type="number"/>
+      </label>
+     </div>
+     <label for="destination">
+      Destination
+      <select id="destination" name="destination">
+       <option>
+        Mercure
+       </option>
+       <option>
+        Vénus
+       </option>
+       <option>
+        Terre
+       </option>
+       <option selected="">
+        Mars
+       </option>
+       <option>
+        Jupiter
+       </option>
+       <option>
+        Saturne
+       </option>
+       <option>
+        Uranus
+       </option>
+       <option>
+        Neptune
+       </option>
+      </select>
+     </label>
+     <button class="button button--primary" disabled="" id="calculate" type="submit">
+      Calculer
+     </button>
+     <noscript>
+      <p>
+       Active JavaScript pour effectuer les calculs. Les formules sont disponibles ci-dessous.
+      </p>
+     </noscript>
+    </form>
+    <div aria-atomic="true" id="calc-result" role="status">
+    </div>
+   </section>
+   <section class="panel calc-info">
+    <h2>
+     Comment ça marche ?
+    </h2>
+    <p>
+     Poids en newtons = masse × 9,8 × rapport de gravité. Équivalent sur une balance terrestre = masse × rapport de gravité. Âge local = âge terrestre ÷ période orbitale (en années terrestres).
+    </p>
+    <p>
+     Les valeurs sont approximatives. Pour les planètes géantes, la gravité est une valeur de référence atmosphérique, pas celle d’une surface solide. L’âge local représente un nombre de révolutions, pas un changement biologique.
+    </p>
+    <p>
+     Source :
+     <a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/planet_table_ratio.html">
+      NASA — Planetary Fact Sheet, ratios terrestres
+     </a>
+     .
+    </p>
+   </section>
+  </main>
+  <footer class="footer">
+   <div class="shell">
+    ASTROQUEST · Projet pédagogique
+    <span>
+     Illustrations artistiques originales ·
+     <a href="calculateur.html">
+      Calculateur
+     </a>
+    </span>
+   </div>
+  </footer>
+ </body>
+</html>

@@ -1,0 +1,10 @@
+import { initTheme } from './theme.js';
+import { initMenu } from './menu.js';
+import { initPlanets } from './planets.js';
+import { initQuiz } from './quiz.js';
+import { initCalculator } from './calculator.js';
+initTheme();
+initMenu();
+initPlanets();
+initQuiz();
+initCalculator();
